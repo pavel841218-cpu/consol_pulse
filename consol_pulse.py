@@ -24,14 +24,14 @@ MAX_PRICE = float(os.environ.get("MAX_PRICE", "1.0"))
 
 # --- НАСТРОЙКИ ПОЛКИ (1H СТРУКТУРА) ---
 SHELF_HOURS = 6
-SHELF_MAX_RANGE_PCT = 5.0
-MIN_OI_GROWTH_PCT = 20.0
+SHELF_MAX_RANGE_PCT = 6.0
+MIN_OI_GROWTH_PCT = 10.0
 MAX_FUNDING_RATE = -0.0001
 
 # --- НАСТРОЙКИ ПРОБОЯ И СПОТОВОГО ДАВЛЕНИЯ (CVD) ---
 BREAKOUT_TOLERANCE = float(os.environ.get("BREAKOUT_TOLERANCE", "1.0"))
 SPOT_CVD_WINDOW_SEC = int(os.environ.get("SPOT_CVD_WINDOW_SEC", "300"))
-SPOT_CVD_THRESHOLD_USD = float(os.environ.get("SPOT_CVD_THRESHOLD_USD", "20000"))
+SPOT_CVD_THRESHOLD_USD = float(os.environ.get("SPOT_CVD_THRESHOLD_USD", "10000"))
 MIN_WHALE_TRADE_USD = float(os.environ.get("MIN_WHALE_TRADE_USD", "1000"))
 
 # --- НАСТРОЙКИ ВЫХОДА ---
